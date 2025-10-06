@@ -1,1 +1,30 @@
 .env
+
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE files
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# macOS
+.DS_Store
+
+# Database files
+*.sqlite3
+
+# Chromadb and Chroma local DB directories
+chroma_dynamic_prompt/
+chroma_memory/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
