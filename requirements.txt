@@ -1,0 +1,10 @@
+python-dotenv
+numpy
+scikit-learn
+matplotlib
+langchain
+langchain-community
+chromadb
+faiss-cpu
+openai
+tqdm
